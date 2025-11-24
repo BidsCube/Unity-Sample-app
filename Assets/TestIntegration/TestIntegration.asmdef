@@ -1,0 +1,17 @@
+{
+    "name": "TestIntegration",
+    "rootNamespace": "",
+    "references": [
+        "com.bidscube.sdk",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
